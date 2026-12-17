@@ -1,0 +1,9 @@
+Matrix Mayhem - Sattwik Bhattacharjee
+
+Running page URL (course host):
+https://codd.cs.gsu.edu/~sbhattacharjee6/inc08/matrix_mayhem.php
+
+Local run instructions:
+1. Open a terminal in the folder containing matrix_mayhem.php
+2. Run: php -S localhost:8000
+3. Visit: http://localhost:8000/matrix_mayhem.php

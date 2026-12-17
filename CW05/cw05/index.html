@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CW-05 JS Form Validation | Sattwik Bhattacharjee</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- defer: script runs after the DOM is parsed, so no inline handlers are needed -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <header>
+      <p class="course">CSC 6370 · Web Programming · CW-05</p>
+      <h1>Add a User</h1>
+      <p class="hint">All three fields are required. The ID must be numbers only.</p>
+    </header>
+
+    <!-- Live summary that screen readers announce whenever it changes -->
+    <div id="errorSummary" class="summary" role="alert" aria-live="assertive" hidden></div>
+
+    <!-- novalidate: JavaScript does the checking, not the browser's built-in bubbles -->
+    <form id="userForm" novalidate>
+      <div class="field">
+        <!-- red text goes here, ABOVE the field (requirement 3) -->
+        <span class="error" id="userIdError" aria-live="polite"></span>
+        <label for="userId">ID</label>
+        <input type="text" id="userId" name="userId" inputmode="numeric"
+               autocomplete="off" aria-describedby="userIdError">
+      </div>
+
+      <div class="field">
+        <span class="error" id="firstNameError" aria-live="polite"></span>
+        <label for="firstName">First Name</label>
+        <input type="text" id="firstName" name="firstName"
+               autocomplete="given-name" aria-describedby="firstNameError">
+      </div>
+
+      <div class="field">
+        <span class="error" id="lastNameError" aria-live="polite"></span>
+        <label for="lastName">Last Name</label>
+        <input type="text" id="lastName" name="lastName"
+               autocomplete="family-name" aria-describedby="lastNameError">
+      </div>
+
+      <button type="button" id="addBtn">Add</button>
+    </form>
+
+    <!-- Success output: replaced (not appended) on every valid Add (requirement 6) -->
+    <section id="result" class="result" aria-live="polite" hidden></section>
+  </main>
+
+  <footer>Sattwik Bhattacharjee · Georgia State University · Fall 2026</footer>
+</body>
+</html>

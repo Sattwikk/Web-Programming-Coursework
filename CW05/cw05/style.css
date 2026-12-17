@@ -1,0 +1,87 @@
+/* CW-05 JS Form Validation - Sattwik Bhattacharjee */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+  background: #eef2f7;
+  color: #1f2933;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 16px;
+}
+
+.card {
+  width: 100%;
+  max-width: 440px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(15, 35, 70, 0.12);
+  padding: 28px 32px 32px;
+}
+
+.course { margin: 0; font-size: 0.8rem; color: #0039a6; font-weight: 600; letter-spacing: .03em; }
+h1 { margin: 6px 0 4px; font-size: 1.6rem; }
+.hint { margin: 0 0 18px; font-size: 0.9rem; color: #52606d; }
+
+.field { display: flex; flex-direction: column; margin-bottom: 16px; }
+
+label { font-weight: 600; margin-bottom: 4px; }
+
+input {
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 1.5px solid #cbd2d9;
+  border-radius: 6px;
+  transition: border-color .15s, box-shadow .15s;
+}
+input:focus { outline: none; border-color: #0039a6; box-shadow: 0 0 0 3px rgba(0, 57, 166, .15); }
+
+/* Error state set from JavaScript */
+input.invalid { border-color: #d0021b; background: #fff5f5; }
+input.invalid:focus { box-shadow: 0 0 0 3px rgba(208, 2, 27, .15); }
+
+/* Red text above the field */
+.error { color: #d0021b; font-size: 0.85rem; font-weight: 600; min-height: 0; }
+.error:not(:empty) { margin-bottom: 4px; }
+
+.summary {
+  background: #fdecea;
+  border-left: 4px solid #d0021b;
+  color: #8a1010;
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin-bottom: 18px;
+  font-size: 0.9rem;
+}
+.summary ol { margin: 6px 0 0; padding-left: 20px; }
+
+button {
+  width: 100%;
+  padding: 11px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+  background: #0039a6;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:hover { background: #002d82; }
+button:focus-visible { outline: 3px solid #7aa7ff; outline-offset: 2px; }
+
+.result {
+  margin-top: 22px;
+  padding: 14px 18px;
+  border-radius: 8px;
+  background: #e8f6ee;
+  border-left: 4px solid #1a7f4b;
+}
+.result h2 { margin: 0 0 8px; font-size: 1.05rem; color: #14633a; }
+.result dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; }
+.result dt { font-weight: 700; }
+.result dd { margin: 0; word-break: break-word; }
+
+footer { margin-top: 20px; font-size: 0.8rem; color: #7b8794; }

@@ -1,0 +1,24 @@
+IN-CLASS 04 — CSS GRID & FLEXBOX
+CODD Submission Links
+
+Recipe (Flexbox):
+https://codd.cs.gsu.edu/~sbhattacharjee6/web/inc/inc4/recipe/oatmeal_cookies.html
+
+Tic-Tac-Toe (CSS Grid):
+https://codd.cs.gsu.edu/~sbhattacharjee6/web/inc/inc4/tic-tac-toe/tic-tac-toe.html
+
+Critical Thinking Answers (Word document):
+https://codd.cs.gsu.edu/~sbhattacharjee6/web/inc/inc4/Critical_Thinking.docx
+
+Evidence screenshots (uploaded directory):
+~/public_html/web/inc/inc4/Evidence/
+
+Direct screenshot URLs:
+https://codd.cs.gsu.edu/~sbhattacharjee6/web/inc/inc4/Evidence/Recipe_320.png
+https://codd.cs.gsu.edu/~sbhattacharjee6/web/inc/inc4/Evidence/Recipe_768.png
+https://codd.cs.gsu.edu/~sbhattacharjee6/web/inc/inc4/Evidence/Recipe_1440.png
+https://codd.cs.gsu.edu/~sbhattacharjee6/web/inc/inc4/Evidence/Grid_320.png
+https://codd.cs.gsu.edu/~sbhattacharjee6/web/inc/inc4/Evidence/Grid_768.png
+https://codd.cs.gsu.edu/~sbhattacharjee6/web/inc/inc4/Evidence/Grid_1440.png
+
+Note: The URLs are based on the files confirmed in the CODD terminal listing, including Critical_Thinking.docx. Public browser access has not been independently verified. The inc4 directory itself may return 403 because directory listing is disabled.

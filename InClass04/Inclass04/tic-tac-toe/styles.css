@@ -1,0 +1,41 @@
+body {
+   font-family: Roboto, Helvetica, sans-serif;
+   text-align: center;
+}
+
+.x {
+   color: red;
+}
+
+.o {
+   color: blue;
+ }
+ 
+#board {
+   font: 85px arial, sans-serif;
+   margin: 3px;
+   
+   display: grid;
+grid-template-columns: repeat(3, 100px);
+grid-template-rows: repeat(3, 100px);
+gap: 10px;
+justify-content: center;    
+
+}
+
+#board > div {
+   border: 1px solid LightSkyBlue;
+   text-align: center;
+}
+#board > div {
+   background-color: #e8f0ff;
+   border: 2px solid #345995;
+   border-radius: 8px;
+
+   display: flex;
+   justify-content: center;
+   align-items: center;
+
+   font-size: 48px;
+   font-weight: bold;
+}
